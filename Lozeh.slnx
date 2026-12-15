@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lozeh.Infrastructure/Lozeh.Infrastructure.csproj" />
+  <Project Path="Lozeh.Application/Lozeh.Application.csproj" />
+  <Project Path="Lozeh.Domain/Lozeh.Domain.csproj" />
+  <Project Path="Lozeh.Api/Lozeh.Api.csproj" />
+</Solution>

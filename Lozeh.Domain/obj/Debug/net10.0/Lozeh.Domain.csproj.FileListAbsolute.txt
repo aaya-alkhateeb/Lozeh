@@ -1,0 +1,13 @@
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\bin\Debug\net10.0\Lozeh.Domain.deps.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\bin\Debug\net10.0\Lozeh.Domain.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\bin\Debug\net10.0\Lozeh.Domain.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.AssemblyInfoInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.AssemblyInfo.cs
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.csproj.CoreCompileInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.sourcelink.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\refint\Lozeh.Domain.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Domain.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\ref\Lozeh.Domain.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Domain\obj\Debug\net10.0\Lozeh.Do.75949148.Up2Date

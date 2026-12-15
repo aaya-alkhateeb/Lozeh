@@ -1,0 +1,13 @@
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\bin\Debug\net10.0\Lozeh.Infrastructure.deps.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\bin\Debug\net10.0\Lozeh.Infrastructure.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\bin\Debug\net10.0\Lozeh.Infrastructure.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.AssemblyInfoInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.AssemblyInfo.cs
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.sourcelink.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\refint\Lozeh.Infrastructure.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.Infrastructure.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\ref\Lozeh.Infrastructure.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Infrastructure\obj\Debug\net10.0\Lozeh.In.3D3A1B49.Up2Date

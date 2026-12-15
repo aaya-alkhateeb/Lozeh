@@ -1,0 +1,16 @@
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\bin\Debug\net11.0\Lozeh.Application.deps.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\bin\Debug\net11.0\Lozeh.Application.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\bin\Debug\net11.0\Lozeh.Application.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.AssemblyInfoInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.AssemblyInfo.cs
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.csproj.CoreCompileInputs.cache
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.sourcelink.json
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\refint\Lozeh.Application.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\ref\Lozeh.Application.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Ap.E84C5579.Up2Date
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\bin\Debug\net11.0\Lozeh.Domain.dll
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\bin\Debug\net11.0\Lozeh.Domain.pdb
+C:\Aaya Alkhateeb\ASP.NET Projects\Lozeh\Lozeh.Application\obj\Debug\net11.0\Lozeh.Application.csproj.AssemblyReference.cache
