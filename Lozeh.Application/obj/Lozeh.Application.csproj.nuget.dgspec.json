@@ -33,8 +33,8 @@
             "framework": "net11.0",
             "targetAlias": "net11.0",
             "projectReferences": {
-              "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj": {
-                "projectPath": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj"
+              "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj": {
+                "projectPath": "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj"
               }
             }
           }
@@ -55,6 +55,20 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "FluentValidation.DependencyInjectionExtensions": {
+              "target": "Package",
+              "version": "[12.2.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[15.0.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -385,14 +399,14 @@
         }
       }
     },
-    "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj": {
+    "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj",
+        "projectUniqueName": "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj",
         "projectName": "Lozeh.Domain",
-        "projectPath": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj",
+        "projectPath": "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj",
         "packagesPath": "C:\\Users\\shai5\\.nuget\\packages\\",
-        "outputPath": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\obj\\",
+        "outputPath": "c:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

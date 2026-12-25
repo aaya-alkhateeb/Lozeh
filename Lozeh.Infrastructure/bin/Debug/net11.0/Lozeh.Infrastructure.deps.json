@@ -8,7 +8,7 @@
     ".NETCoreApp,Version=v11.0": {
       "Lozeh.Infrastructure/1.0.0": {
         "dependencies": {
-          "Lozeh.Application": "1.0.0",
+          "Lozeh.Domain": "1.0.0",
           "Microsoft.EntityFrameworkCore": "11.0.1",
           "Microsoft.EntityFrameworkCore.Design": "11.0.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1",
@@ -924,17 +924,6 @@
           }
         }
       },
-      "Lozeh.Application/1.0.0": {
-        "dependencies": {
-          "Lozeh.Domain": "1.0.0"
-        },
-        "runtime": {
-          "Lozeh.Application.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
-          }
-        }
-      },
       "Lozeh.Domain/1.0.0": {
         "runtime": {
           "Lozeh.Domain.dll": {
@@ -1265,11 +1254,6 @@
       "sha512": "sha512-tvq1DkIPvMiZeuS0LX31wuqdQc34oB1xnT9teTAV7puRGbljJpu1kSUe+GK/QkNOmrtQo+h0hZms4hh5jerhbQ==",
       "path": "system.threading.ratelimiting/9.0.21",
       "hashPath": "system.threading.ratelimiting.9.0.21.nupkg.sha512"
-    },
-    "Lozeh.Application/1.0.0": {
-      "type": "project",
-      "serviceable": false,
-      "sha512": ""
     },
     "Lozeh.Domain/1.0.0": {
       "type": "project",

@@ -1,4 +1,4 @@
-using Lozeh.Domain;
+using Lozeh.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace Lozeh.Infrastructure

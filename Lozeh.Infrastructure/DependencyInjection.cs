@@ -1,3 +1,5 @@
+using Lozeh.Domain.Interfaces;
+using Lozeh.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -13,6 +15,8 @@ namespace Lozeh.Infrastructure
 
                 options.UseSqlServer("Server=.;Database=LozehDb;Trusted_Connection=True;TrustServerCertificate=True;");
             });
+
+            services.AddScoped<IPostRepository,PostRepository>();
 
             return services;
         }

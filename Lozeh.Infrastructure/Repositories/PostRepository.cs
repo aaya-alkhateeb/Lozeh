@@ -1,5 +1,7 @@
 using Lozeh.Domain;
-using Lozeh.Infrastructure.Interfaces;
+using Lozeh.Domain.Entities;
+using Lozeh.Domain.Interfaces;
+
 using Microsoft.EntityFrameworkCore;
 
 namespace Lozeh.Infrastructure.Repositories
@@ -25,10 +27,12 @@ namespace Lozeh.Infrastructure.Repositories
             return await _context.Posts.ToListAsync();
         }
 
-        public async Task AddPostAsync(PostEntity post)
+        public async Task<PostEntity> AddPostAsync(PostEntity post)
         {
-            _context.Posts.Add(post);
+            var result = await _context.Posts.AddAsync(post);
             await _context.SaveChangesAsync();
+
+            return result.Entity;
         }
 
         public async Task UpdatePostAsync(long id, PostEntity post)

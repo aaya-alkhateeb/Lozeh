@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lozeh.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b3cea20fec2da0b1f3e7c8617bed79c66e548ac9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+429ceec93cdb9d14f4eae3caf8c126e4ffa233f0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lozeh.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lozeh.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

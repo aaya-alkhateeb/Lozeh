@@ -1,6 +1,7 @@
-using Lozeh.Domain;
 
-namespace Lozeh.Infrastructure.Interfaces
+using Lozeh.Domain.Entities;
+
+namespace Lozeh.Domain.Interfaces
 {
     public interface IPostRepository
     {
@@ -31,7 +32,7 @@ namespace Lozeh.Infrastructure.Interfaces
         /// </summary>
         /// <param name="post"></param>
         #endregion
-        Task AddPostAsync(PostEntity post);
+        Task<PostEntity> AddPostAsync(PostEntity post);
         
         #region updateSummary
         /// <summary>

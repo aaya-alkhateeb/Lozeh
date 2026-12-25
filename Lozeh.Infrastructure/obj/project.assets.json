@@ -1065,19 +1065,6 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Lozeh.Application/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v11.0",
-        "dependencies": {
-          "Lozeh.Domain": "1.0.0"
-        },
-        "compile": {
-          "bin/placeholder/Lozeh.Application.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/Lozeh.Application.dll": {}
-        }
-      },
       "Lozeh.Domain/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
@@ -2483,11 +2470,6 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Lozeh.Application/1.0.0": {
-      "type": "project",
-      "path": "../Lozeh.Application/Lozeh.Application.csproj",
-      "msbuildProject": "../Lozeh.Application/Lozeh.Application.csproj"
-    },
     "Lozeh.Domain/1.0.0": {
       "type": "project",
       "path": "../Lozeh.Domain/Lozeh.Domain.csproj",
@@ -2496,7 +2478,7 @@
   },
   "projectFileDependencyGroups": {
     "net11.0": [
-      "Lozeh.Application >= 1.0.0",
+      "Lozeh.Domain >= 1.0.0",
       "Microsoft.EntityFrameworkCore >= 11.0.1",
       "Microsoft.EntityFrameworkCore.Design >= 11.0.1",
       "Microsoft.EntityFrameworkCore.SqlServer >= 11.0.1",
@@ -2536,8 +2518,8 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
-            "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Application\\Lozeh.Application.csproj": {
-              "projectPath": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Application\\Lozeh.Application.csproj"
+            "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj": {
+              "projectPath": "C:\\Aaya Alkhateeb\\ASP.NET Projects\\Lozeh\\Lozeh.Domain\\Lozeh.Domain.csproj"
             }
           }
         }
