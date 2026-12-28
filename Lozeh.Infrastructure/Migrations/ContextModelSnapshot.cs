@@ -16,7 +16,7 @@ partial class ContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261215112711_InitialCreate";
+    public override string LastMigrationId => "20261228111611_ConfigurePosts";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -27,7 +27,7 @@ partial class ContextModelSnapshot : ModelSnapshot
 
         SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-        modelBuilder.Entity("Lozeh.Domain.PostEntity", b =>
+        modelBuilder.Entity("Lozeh.Domain.Entities.PostEntity", b =>
             {
                 var id = b.Property<long>("Id")
                     .ValueGeneratedOnAdd()
@@ -37,12 +37,13 @@ partial class ContextModelSnapshot : ModelSnapshot
 
                 b.Property<string>("Content")
                     .IsRequired()
-                    .HasColumnType("nvarchar(max)");
+                    .HasMaxLength(500)
+                    .HasColumnType("nvarchar(500)");
 
                 b.Property<DateTime>("CreatedAt")
                     .HasColumnType("datetime2");
 
-                b.Property<DateTime>("UpdatedAt")
+                b.Property<DateTime?>("UpdatedAt")
                     .HasColumnType("datetime2");
 
                 b.HasKey("Id");

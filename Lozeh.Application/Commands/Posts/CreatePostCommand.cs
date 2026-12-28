@@ -34,14 +34,7 @@ public class CreatePostCommandHandler : IRequestHandler<CreatePostCommand,PostDT
 
         try
         {
-                var createdPost = await _postRepository.AddPostAsync(new Domain.Entities.PostEntity
-            {
-                Content = post.Content,
-                CreatedAt = DateTime.Now,
-
-                //should be null when first created
-                UpdatedAt = DateTime.Now
-            });
+            var createdPost = await _postRepository.AddPostAsync(new Domain.Entities.PostEntity(post.Content , DateTime.UtcNow));
 
             return new PostDTO
             {
