@@ -35,12 +35,19 @@ namespace Lozeh.Infrastructure.Repositories
             return result.Entity;
         }
 
-        public async Task UpdatePostAsync(long id, PostEntity post)
+        public async Task<PostEntity> UpdatePostAsync(PostEntity post)
         {
-            PostEntity existingPost = await _context.Posts.FindAsync(id)?? throw new KeyNotFoundException($"Post with ID {id} not found.");
+            ArgumentNullException.ThrowIfNull(post);
 
-            _context.Posts.Update(post);
+            if (_context.Entry(post).State == EntityState.Detached)
+            {
+                throw new InvalidOperationException(
+                    "The post must be tracked by this DbContext.");
+            }
+
             await _context.SaveChangesAsync();
+
+            return post;
         }
 
         public async Task DeletePostAsync(long id)

@@ -12,6 +12,7 @@ namespace Lozeh.Api
             services.AddAuthorization();
             services.AddAntiforgery();
             services.AddOpenApi();
+            services.AddProblemDetails();
 
             services.AddApplication().AddInfrastructure();
 

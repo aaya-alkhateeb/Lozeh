@@ -42,7 +42,7 @@ namespace Lozeh.Domain.Interfaces
         /// <param name="post"></param>
         /// <exception cref="KeyNotFoundException">when the post with the specified ID is not found</exception>
         #endregion
-        Task UpdatePostAsync(long id, PostEntity post);
+        Task<PostEntity> UpdatePostAsync(PostEntity post);
 
         #region deleteSummary
         /// <summary>

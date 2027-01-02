@@ -76,6 +76,33 @@ namespace Lozeh.Api.Controllers
             return Ok(result);
         }
 
+        [HttpPut("{id}")]
+        [Consumes("multipart/form-data")]
+        public async Task<IActionResult> UpdatePost([FromForm]UpdatePostDTO post ,[FromRoute] string id )
+        {
+            try
+            {
+                var result =await _sender.Send(new UpdatePostCommand(id , post));
+
+                if(result == null)
+                {
+                    return NotFound();
+                }
+
+                return Ok(result);
+                
+            }
+            catch(ValidationException ex)
+            {
+                foreach(var err in ex.Errors)
+                {
+                    ModelState.AddModelError(err.PropertyName , err.ErrorMessage);
+                }
+
+                return ValidationProblem();
+            }
+        }
+
 
     }
 }
